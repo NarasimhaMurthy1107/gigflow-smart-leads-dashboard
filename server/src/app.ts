@@ -3,7 +3,6 @@ import cors from "cors";
 import cookieParser from "cookie-parser";
 
 import authRoutes from "./routes/authRoutes";
-import testRoutes from "./routes/testRoutes";
 import leadRoutes from "./routes/leadRoutes";
 
 const app = express();
@@ -24,9 +23,6 @@ app.get("/", (_req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
-
-app.use("/api/test", testRoutes);
-
 app.use("/api/leads", leadRoutes);
 
 export default app;
